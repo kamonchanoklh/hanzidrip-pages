@@ -12,17 +12,32 @@
   </url>
   <url>
     <loc>https://kamonchanoklh.github.io/hanzidrip-pages/support.html</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://kamonchanoklh.github.io/hanzidrip-pages/privacy.html</loc>
-    <lastmod>2026-09-06</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://kamonchanoklh.github.io/hanzidrip-pages/acknowledgements.html</loc>
-    <lastmod>2026-09-19</lastmod>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kamonchanoklh.github.io/hanzidrip-pages/th/support.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://kamonchanoklh.github.io/hanzidrip-pages/th/privacy.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://kamonchanoklh.github.io/hanzidrip-pages/th/acknowledgements.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.3</priority>
   </url>
 </urlset>
